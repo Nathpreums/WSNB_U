@@ -8,7 +8,7 @@ WSNB-U combines univariate uplift estimates based on local treatment similaritie
 
 - WSNB-U and WSNB-U without treatment grouping.
 - MUBU-E criterion and optimization.
-- Baselines: ATE, S-Learner, T-Learner and X-Learner.
+- Baselines: ATE, S-Learner, T-Learner and X-Learner (LR, NB, XGB for each).
 - Synthetic experiments.
 - Experiments on public datasets.
 - Feature weight analysis.
